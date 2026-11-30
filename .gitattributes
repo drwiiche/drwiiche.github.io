@@ -1,0 +1,10 @@
+# The MAS payload is a Windows batch file that requires CRLF line endings.
+# This repo has core.autocrlf=true, which would rewrite CRLF to LF when the
+# payload is committed - breaking both the pinned SHA-256 and MAS's own
+# "LF line ending issue" check. `-text` tells git to store the file verbatim.
+*.cmd -text
+
+# The activation bootstrap is served over HTTP and executed by PowerShell.
+# Keep it LF in the working tree so it behaves identically locally and on the
+# deployed site.
+activate.txt text eol=lf
