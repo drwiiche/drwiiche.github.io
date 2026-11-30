@@ -92,5 +92,5 @@ If the app's data practices change, this page will be updated and the effective 
 ## 9. Contact Us
 If you have any questions or suggestions about this Privacy Policy or the app's data handling, contact us:
 
-*   **Support Email:** [support@slideviewer.app](mailto:support@slideviewer.app)
+*   **Support Email:** [support@brahimelmouden.com](mailto:support@brahimelmouden.com)
 *   **Developer Website:** [https://www.brahimelmouden.com/](https://www.brahimelmouden.com/)
