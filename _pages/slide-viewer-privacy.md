@@ -9,7 +9,7 @@ permalink: /slide-viewer-privacy/
 **Effective Date:** November 30, 2026  
 **Applies to:** Slide Viewer for Android (`com.ppt.presentation.viewer.pptx.reader.slides.free`)
 
-This Privacy Policy provides essential information regarding **iqraa** ("we," "our," or "us") with respect to user information handled through our mobile application, **Slide Viewer**, and the use of that information.
+This Privacy Policy provides essential information regarding **Brahim El Mouden** ("we," "our," or "us") with respect to user information handled through our mobile application, **Slide Viewer**, and the use of that information.
 
 Slide Viewer opens PowerPoint presentations on your phone. Your files are read and rendered on the device; they are never uploaded to us and there is no account to create. The only third party that receives data is **Google AdMob**, which supplies the ads you see in the app.
 
@@ -42,7 +42,9 @@ Slide Viewer does not request broad storage access, and it does not read your fi
 The app declares two network permissions, `INTERNET` and `ACCESS_NETWORK_STATE`. Both exist solely for the advertising SDK, so it can request an ad and notice when the device is offline. No presentation data is ever sent over them.
 
 ### When You Share a File
-Choosing **Share** hands the file to whichever app you pick from Android's share sheet (mail, messaging, cloud storage, and so on). The app shares a temporary read-only link via `FileProvider`, not a copy, and it grants access only for that one share. From that moment the receiving app's own privacy policy applies to the file — we have no visibility into it and receive no record of it.
+Choosing **Share** hands the file to whichever app you pick from Android's share sheet (mail, messaging, cloud storage, and so on). The app shares a temporary read-only link, not a copy, and it grants access only for that one share. From that moment the receiving app's own privacy policy applies to the file — we have no visibility into it and receive no record of it.
+
+Exporting a PDF works the same way: the PDF is written to the app's private storage and shared through a temporary, read-only link. It is never uploaded anywhere by us.
 
 ---
 
@@ -75,7 +77,7 @@ Where consent is required, the app shows a Google-certified consent message (via
 ## 6. Your Choices
 *   **Ads consent:** Menu → *Ad privacy options*, or reset your advertising ID in Android settings.
 *   **File access:** Revoke folder access in Android settings, or simply do not add folders.
-*   **Local data:** Clear cached documents in Settings; clear recents in the library; uninstall the app to remove everything.
+*   **Local data:** Clear cached documents in Settings; clear your recent list from **☰ → Clear recent list**; uninstall the app to remove everything.
 
 ---
 
