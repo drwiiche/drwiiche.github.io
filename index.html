@@ -264,6 +264,53 @@
           <!-- List of Resume Entries -->
           <div id="portfolio-list">
 
+            <!-- PROJECT: Slide Viewer -->
+            <article class="resume-entry android">
+              <div class="entry-header">
+                <div class="entry-title-block">
+                  <img src="images/slide-viewer-icon.png" alt="Slide Viewer Icon" class="entry-icon">
+                  <div class="entry-text-block">
+                    <h3 class="entry-title">Slide Viewer: Offline PPT &amp; PPTX Reader</h3>
+                    <span class="entry-role">Lead Android Developer &amp; Parser Architect</span>
+                  </div>
+                </div>
+                <span class="entry-category-badge">Android App</span>
+              </div>
+              <div class="entry-desc">
+                Offline-first PowerPoint presentation viewer for Android supporting both modern <code>.pptx</code> and legacy <code>.ppt</code> files with zero cloud dependencies.
+                <ul>
+                  <li>Engineered a custom pure-Kotlin OOXML (<code>ZipReader</code>, <code>OpcPackage</code>, streaming <code>XmlPullReader</code>) and binary OLE2/BIFF parser with zero third-party office SDKs.</li>
+                  <li>Built a native Android <code>Canvas</code> scene renderer supporting vector shapes, gradients, tables, charts, embedded media, and pinch-to-zoom presentation mode.</li>
+                  <li>Implemented full-text slide search, thumbnail strip navigation, local recent/favourites tracking, and on-device PDF export.</li>
+                  <li>Secured file access via Android Storage Access Framework (SAF), optimized startup with Baseline Profiles, and integrated Google AdMob with UMP consent.</li>
+                </ul>
+              </div>
+              <div class="badge-row">
+                <span class="badge-label">Tech Stack:</span>
+                <span class="tech-badge">Kotlin</span>
+                <span class="tech-badge">Jetpack Compose</span>
+                <span class="tech-badge">Material 3</span>
+                <span class="tech-badge">Android Canvas</span>
+                <span class="tech-badge">Baseline Profile</span>
+                <span class="tech-badge">Google AdMob</span>
+              </div>
+              <div class="badge-row">
+                <span class="badge-label">Techniques:</span>
+                <span class="technique-badge">Custom OOXML &amp; BIFF Parser</span>
+                <span class="technique-badge">Offline-First Rendering</span>
+                <span class="technique-badge">Storage Access Framework</span>
+                <span class="technique-badge">On-Device PDF Export</span>
+              </div>
+              <div class="entry-links">
+                <a href="https://play.google.com/store/apps/details?id=com.ppt.presentation.viewer.pptx.reader.slides.free" target="_blank" rel="noopener" class="entry-link">
+                  <i data-lucide="external-link" style="width: 14px; height: 14px;"></i> Google Play Store
+                </a>
+                <a href="/slide-viewer-privacy/" class="entry-link">
+                  <i data-lucide="shield-alert" style="width: 14px; height: 14px;"></i> Privacy Policy
+                </a>
+              </div>
+            </article>
+
             <!-- PROJECT: Mo3adalk -->
             <article class="resume-entry android">
               <div class="entry-header">
@@ -1045,6 +1092,7 @@
               <a href="/arachno-mech-privacy/">Arachno Mech Privacy Policy</a>
               <a href="/netpulse-wol-privacy/">NetPulse WOL Privacy Policy</a>
               <a href="/mo3adalk-privacy/">Mo3adalk Privacy Policy</a>
+              <a href="/slide-viewer-privacy/">Slide Viewer Privacy Policy</a>
             </div>
           </div>
         </footer>
